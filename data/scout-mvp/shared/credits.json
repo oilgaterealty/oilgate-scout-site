@@ -1,0 +1,159 @@
+{
+  "cc0": [
+    {
+      "asset": "WoodSiding008",
+      "source": "https://ambientcg.com/a/WoodSiding008",
+      "license": "CC0 1.0",
+      "author": "ambientCG (Lennart Demes)"
+    },
+    {
+      "asset": "WoodSiding005",
+      "source": "https://ambientcg.com/a/WoodSiding005",
+      "license": "CC0 1.0",
+      "author": "ambientCG (Lennart Demes)"
+    },
+    {
+      "asset": "WoodSiding009",
+      "source": "https://ambientcg.com/a/WoodSiding009",
+      "license": "CC0 1.0",
+      "author": "ambientCG (Lennart Demes)"
+    },
+    {
+      "asset": "WoodSiding002",
+      "source": "https://ambientcg.com/a/WoodSiding002",
+      "license": "CC0 1.0",
+      "author": "ambientCG (Lennart Demes)"
+    },
+    {
+      "asset": "Bricks060",
+      "source": "https://ambientcg.com/a/Bricks060",
+      "license": "CC0 1.0",
+      "author": "ambientCG (Lennart Demes)"
+    },
+    {
+      "asset": "Bricks097",
+      "source": "https://ambientcg.com/a/Bricks097",
+      "license": "CC0 1.0",
+      "author": "ambientCG (Lennart Demes)"
+    },
+    {
+      "asset": "PaintedPlaster017",
+      "source": "https://ambientcg.com/a/PaintedPlaster017",
+      "license": "CC0 1.0",
+      "author": "ambientCG (Lennart Demes)"
+    },
+    {
+      "asset": "PaintedPlaster002",
+      "source": "https://ambientcg.com/a/PaintedPlaster002",
+      "license": "CC0 1.0",
+      "author": "ambientCG (Lennart Demes)"
+    },
+    {
+      "asset": "Concrete034",
+      "source": "https://ambientcg.com/a/Concrete034",
+      "license": "CC0 1.0",
+      "author": "ambientCG (Lennart Demes)"
+    },
+    {
+      "asset": "Leaf001",
+      "source": "https://ambientcg.com/a/Leaf001",
+      "license": "CC0 1.0",
+      "author": "ambientCG (Lennart Demes)"
+    },
+    {
+      "asset": "Leaf002",
+      "source": "https://ambientcg.com/a/Leaf002",
+      "license": "CC0 1.0",
+      "author": "ambientCG (Lennart Demes)"
+    },
+    {
+      "asset": "Leaf003",
+      "source": "https://ambientcg.com/a/Leaf003",
+      "license": "CC0 1.0",
+      "author": "ambientCG (Lennart Demes)"
+    },
+    {
+      "asset": "Bark012",
+      "source": "https://ambientcg.com/a/Bark012",
+      "license": "CC0 1.0",
+      "author": "ambientCG (Lennart Demes)"
+    },
+    {
+      "asset": "Bark007",
+      "source": "https://ambientcg.com/a/Bark007",
+      "license": "CC0 1.0",
+      "author": "ambientCG (Lennart Demes)"
+    },
+    {
+      "asset": "RoofingTiles006",
+      "source": "https://ambientcg.com/a/RoofingTiles006",
+      "license": "CC0 1.0",
+      "author": "ambientCG (Lennart Demes)"
+    },
+    {
+      "asset": "Grass004",
+      "source": "https://ambientcg.com/a/Grass004",
+      "license": "CC0 1.0",
+      "author": "ambientCG (Lennart Demes)"
+    },
+    {
+      "asset": "Asphalt025C",
+      "source": "https://ambientcg.com/a/Asphalt025C",
+      "license": "CC0 1.0",
+      "author": "ambientCG (Lennart Demes)"
+    },
+    {
+      "asset": "PaintedWood009C",
+      "source": "https://ambientcg.com/a/PaintedWood009C",
+      "license": "CC0 1.0",
+      "author": "ambientCG (Lennart Demes)"
+    },
+    {
+      "asset": "Gravel022",
+      "source": "https://ambientcg.com/a/Gravel022",
+      "license": "CC0 1.0",
+      "author": "ambientCG (Lennart Demes)"
+    },
+    {
+      "asset": "shrub_02",
+      "source": "https://polyhaven.com/a/shrub_02",
+      "license": "CC0 1.0",
+      "author": "Rico Cilliers"
+    },
+    {
+      "asset": "shrub_04",
+      "source": "https://polyhaven.com/a/shrub_04",
+      "license": "CC0 1.0",
+      "author": "Rico Cilliers"
+    },
+    {
+      "asset": "tree_small_02",
+      "source": "https://polyhaven.com/a/tree_small_02",
+      "license": "CC0 1.0",
+      "author": "Rico Cilliers"
+    }
+  ],
+  "openData": [
+    {
+      "source": "USGS 3DEP Ohio Statewide Phase 1 LiDAR (2019)",
+      "license": "Public Domain"
+    },
+    {
+      "source": "Ohio OSIP Most Current 6-inch Orthoimagery (2025)",
+      "license": "Ohio Public Data"
+    },
+    {
+      "source": "Summit County GIS Building Footprints & Parcels",
+      "license": "Public Records"
+    },
+    {
+      "source": "Overture Maps / OpenStreetMap Building Footprints",
+      "license": "ODbL-1.0"
+    },
+    {
+      "source": "US Census TIGERweb 2020 ZCTA Boundaries",
+      "license": "Public Domain"
+    }
+  ],
+  "google": "NOT used. Owned V12 open-data pipeline only."
+}

@@ -1,0 +1,371 @@
+{
+  "schemaVersion": 1,
+  "version": "scout-mvp-v1",
+  "shared": "shared/",
+  "zips": [
+    {
+      "slug": "44305",
+      "label": "44305 (Goodyear Heights)",
+      "bounds": [
+        -81.50188,
+        41.054219,
+        -81.416675,
+        41.097065
+      ],
+      "origin": [
+        -81.461945,
+        41.075648
+      ],
+      "manifest": "44305/manifest.json",
+      "stats": {
+        "chunks": 156,
+        "buildings": 11816,
+        "trees": 33467,
+        "buildSeconds": 1481.8,
+        "totalMB": 66.21,
+        "glbMB": 28.07,
+        "groundWebpMB": 32.61,
+        "roofWebpMB": 0.66,
+        "jsonMB": 4.87
+      }
+    },
+    {
+      "slug": "44303",
+      "label": "44303",
+      "bounds": [
+        -81.553349,
+        41.085368,
+        -81.518652,
+        41.122953
+      ],
+      "origin": [
+        -81.538651,
+        41.104168
+      ],
+      "manifest": "44303/manifest.json",
+      "stats": {
+        "chunks": 56,
+        "buildings": 3017,
+        "trees": 12057,
+        "buildSeconds": 23.0,
+        "totalMB": 24.01,
+        "glbMB": 9.83,
+        "groundWebpMB": 12.33,
+        "roofWebpMB": 0.23,
+        "jsonMB": 1.61
+      }
+    },
+    {
+      "slug": "44302",
+      "label": "44302",
+      "bounds": [
+        -81.557274,
+        41.078399,
+        -81.519318,
+        41.103351
+      ],
+      "origin": [
+        -81.536688,
+        41.089013
+      ],
+      "manifest": "44302/manifest.json",
+      "stats": {
+        "chunks": 34,
+        "buildings": 2261,
+        "trees": 6253,
+        "buildSeconds": 122.2,
+        "totalMB": 14.85,
+        "glbMB": 6.28,
+        "groundWebpMB": 7.46,
+        "roofWebpMB": 0.13,
+        "jsonMB": 0.98
+      }
+    },
+    {
+      "slug": "44313",
+      "label": "44313",
+      "bounds": [
+        -81.611335,
+        41.091971,
+        -81.519104,
+        41.201001
+      ],
+      "origin": [
+        -81.568226,
+        41.146439
+      ],
+      "manifest": "44313/manifest.json",
+      "stats": {
+        "chunks": 326,
+        "buildings": 11025,
+        "trees": 70054,
+        "buildSeconds": 91.9,
+        "totalMB": 117.55,
+        "glbMB": 35.88,
+        "groundWebpMB": 73.13,
+        "roofWebpMB": 0.99,
+        "jsonMB": 7.55
+      }
+    },
+    {
+      "slug": "44333",
+      "label": "44333",
+      "bounds": [
+        -81.6999,
+        41.105567,
+        -81.576141,
+        41.205832
+      ],
+      "origin": [
+        -81.637063,
+        41.155952
+      ],
+      "manifest": "44333/manifest.json",
+      "stats": {
+        "chunks": 561,
+        "buildings": 10102,
+        "trees": 130083,
+        "buildSeconds": 76.3,
+        "totalMB": 171.56,
+        "glbMB": 38.91,
+        "groundWebpMB": 120.19,
+        "roofWebpMB": 1.17,
+        "jsonMB": 11.28
+      }
+    },
+    {
+      "slug": "44319",
+      "label": "44319",
+      "bounds": [
+        -81.574715,
+        40.926623,
+        -81.473496,
+        41.032855
+      ],
+      "origin": [
+        -81.530272,
+        40.979407
+      ],
+      "manifest": "44319/manifest.json",
+      "stats": {
+        "chunks": 452,
+        "buildings": 16161,
+        "trees": 100798,
+        "buildSeconds": 92.1,
+        "totalMB": 114.55,
+        "glbMB": 45.12,
+        "groundWebpMB": 57.66,
+        "roofWebpMB": 1.1,
+        "jsonMB": 10.68
+      }
+    },
+    {
+      "slug": "44312",
+      "label": "44312",
+      "bounds": [
+        -81.494707,
+        40.963529,
+        -81.388042,
+        41.065204
+      ],
+      "origin": [
+        -81.428153,
+        41.014384
+      ],
+      "manifest": "44312/manifest.json",
+      "stats": {
+        "chunks": 421,
+        "buildings": 22952,
+        "trees": 89515,
+        "buildSeconds": 245.0,
+        "totalMB": 140.83,
+        "glbMB": 55.6,
+        "groundWebpMB": 72.47,
+        "roofWebpMB": 1.4,
+        "jsonMB": 11.35
+      }
+    },
+    {
+      "slug": "firestone-park",
+      "label": "44301 / 44306 (Firestone Park)",
+      "bounds": [
+        -81.543044,
+        41.028703,
+        -81.500059,
+        41.05492
+      ],
+      "origin": [
+        -81.5211,
+        41.042088
+      ],
+      "manifest": "firestone-park/manifest.json",
+      "stats": {
+        "chunks": 62,
+        "buildings": 6170,
+        "trees": 14014,
+        "buildSeconds": 30.6,
+        "totalMB": 29.53,
+        "glbMB": 14.21,
+        "groundWebpMB": 12.71,
+        "roofWebpMB": 0.32,
+        "jsonMB": 2.29
+      }
+    },
+    {
+      "slug": "44321",
+      "label": "44321",
+      "bounds": [
+        -81.697752,
+        41.055079,
+        -81.602043,
+        41.143257
+      ],
+      "origin": [
+        -81.645893,
+        41.099171
+      ],
+      "manifest": "44321/manifest.json",
+      "stats": {
+        "chunks": 329,
+        "buildings": 6241,
+        "trees": 73097,
+        "buildSeconds": 84.3,
+        "totalMB": 73.08,
+        "glbMB": 20.65,
+        "groundWebpMB": 45.35,
+        "roofWebpMB": 0.64,
+        "jsonMB": 6.44
+      }
+    },
+    {
+      "slug": "44203",
+      "label": "44203",
+      "bounds": [
+        -81.70394,
+        40.965008,
+        -81.551904,
+        41.080498
+      ],
+      "origin": [
+        -81.631961,
+        41.022886
+      ],
+      "manifest": "44203/manifest.json",
+      "stats": {
+        "chunks": 734,
+        "buildings": 27785,
+        "trees": 165367,
+        "buildSeconds": 525.8,
+        "totalMB": 191.48,
+        "glbMB": 72.45,
+        "groundWebpMB": 99.39,
+        "roofWebpMB": 1.84,
+        "jsonMB": 17.8
+      }
+    },
+    {
+      "slug": "44221",
+      "label": "44221",
+      "bounds": [
+        -81.497537,
+        41.115173,
+        -81.449916,
+        41.171733
+      ],
+      "origin": [
+        -81.473297,
+        41.143543
+      ],
+      "manifest": "44221/manifest.json",
+      "stats": {
+        "chunks": 144,
+        "buildings": 16093,
+        "trees": 31473,
+        "buildSeconds": 74.6,
+        "totalMB": 72.41,
+        "glbMB": 41.18,
+        "groundWebpMB": 24.16,
+        "roofWebpMB": 0.89,
+        "jsonMB": 6.18
+      }
+    },
+    {
+      "slug": "44250",
+      "label": "44250",
+      "bounds": [
+        -81.444986,
+        41.014662,
+        -81.416052,
+        41.027724
+      ],
+      "origin": [
+        -81.431583,
+        41.022021
+      ],
+      "manifest": "44250/manifest.json",
+      "stats": {
+        "chunks": 24,
+        "buildings": 926,
+        "trees": 5032,
+        "buildSeconds": 13.4,
+        "totalMB": 7.45,
+        "glbMB": 2.42,
+        "groundWebpMB": 4.41,
+        "roofWebpMB": 0.06,
+        "jsonMB": 0.57
+      }
+    },
+    {
+      "slug": "44260",
+      "label": "44260",
+      "bounds": [
+        -81.417059,
+        40.980894,
+        -81.256526,
+        41.087641
+      ],
+      "origin": [
+        -81.325183,
+        41.034303
+      ],
+      "manifest": "44260/manifest.json",
+      "stats": {
+        "chunks": 713,
+        "buildings": 4103,
+        "trees": 154007,
+        "buildSeconds": 104.2,
+        "totalMB": 142.37,
+        "glbMB": 11.4,
+        "groundWebpMB": 119.12,
+        "roofWebpMB": 0.64,
+        "jsonMB": 11.21
+      }
+    },
+    {
+      "slug": "44278",
+      "label": "44278",
+      "bounds": [
+        -81.465957,
+        41.060225,
+        -81.382721,
+        41.135793
+      ],
+      "origin": [
+        -81.429174,
+        41.097975
+      ],
+      "manifest": "44278/manifest.json",
+      "stats": {
+        "chunks": 303,
+        "buildings": 8366,
+        "trees": 69688,
+        "buildSeconds": 52.4,
+        "totalMB": 87.3,
+        "glbMB": 27.58,
+        "groundWebpMB": 52.26,
+        "roofWebpMB": 0.78,
+        "jsonMB": 6.68
+      }
+    }
+  ]
+}
