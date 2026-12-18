@@ -29,7 +29,7 @@
         sessionStorage.setItem(k, v);
       }
       return v;
-    } catch (_) {
+    } catch {
       return 'anon';
     }
   }
@@ -47,7 +47,7 @@
         },
         body: JSON.stringify(payload),
       });
-    } catch (_) {
+    } catch {
       return Promise.resolve();
     }
   }
