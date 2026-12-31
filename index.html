@@ -2,16 +2,23 @@
 <html lang="en">
   <head>
     <meta charset="utf-8" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; base-uri 'self'; object-src 'none'; form-action 'self'; manifest-src 'self'; script-src 'self' 'wasm-unsafe-eval' https://oilgateai.com https://cdn.jsdelivr.net https://www.googletagmanager.com https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net; font-src 'self' data: https://tiles.openfreemap.org; img-src 'self' data: blob: https://oilgateai.com https://*.supabase.co https://tile.openstreetmap.org https://*.tile.openstreetmap.org https://tiles.openfreemap.org https://tile.googleapis.com https://*.googleapis.com https://*.gstatic.com https://cdn.jsdelivr.net https://www.google-analytics.com https://www.googletagmanager.com; connect-src 'self' blob: data: https://*.supabase.co wss://*.supabase.co https://oilgateai.com https://tiles.openfreemap.org https://tile.openstreetmap.org https://*.tile.openstreetmap.org https://nominatim.openstreetmap.org https://scgis.summitoh.net https://tile.googleapis.com https://cdn.jsdelivr.net https://www.google-analytics.com https://*.google-analytics.com https://region1.google-analytics.com https://analytics.google.com https://*.analytics.google.com https://www.googletagmanager.com https://cloudflareinsights.com; worker-src 'self' blob: https://cdn.jsdelivr.net; child-src 'self' blob:; media-src 'self' blob: data:"
+    />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="theme-color" content="#0b2942" />
     <meta name="color-scheme" content="light" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Oilgate Scout" />
     <title>Oilgate Scout | Spot it. Send it. Track it.</title>
     <meta name="description" content="Know a property Oilgate Realty should see? Drop the address, tell us what you know, and track your referral." />
     <meta name="application-name" content="Oilgate Scout" />
     <meta name="robots" content="index, follow" />
     <link rel="canonical" href="https://oilgatescout.oilgaterealty.com/" />
-    <link rel="icon" href="/brand/ogr-logo-square.png" />
-    <link rel="apple-touch-icon" href="/brand/ogr-logo-square.png" />
+    <link rel="manifest" href="/scout.webmanifest" />
+    <link rel="icon" href="/brand/favicons/scout-192.png" />
+    <link rel="apple-touch-icon" href="/brand/favicons/scout-180.png" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Oilgate Scout" />
     <meta property="og:title" content="Know a property we should see?" />
@@ -25,12 +32,11 @@
     <meta name="twitter:title" content="Oilgate Scout" />
     <meta name="twitter:description" content="Spot a property. Send it to Oilgate. Track what happens." />
     <meta name="twitter:image" content="https://oilgatescout.oilgaterealty.com/og.png" />
-      <script defer src="/oilgate-telemetry.js" data-fleet="oilgate-scout" data-surface="public" data-ga4="G-LGLS6JKNCJ"></script>
-    <script type="module" crossorigin src="/assets/index-DSRGd0pz.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-C0s2vdaU.css">
+    <script type="module" crossorigin src="/assets/index-DJdgLgT7.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-LvSCDppD.css">
   </head>
   <body>
     <div id="root"></div>
-    <noscript>Oilgate Scout needs JavaScript to show the map and referral form.</noscript>
+    <noscript>Oilgate Scout needs JavaScript to show the map and referral form.</noscript>
   </body>
 </html>

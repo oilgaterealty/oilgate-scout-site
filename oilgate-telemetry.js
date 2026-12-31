@@ -30,7 +30,15 @@
   // OG-ID: never on sign-in, join, invite, reset, account or callback pages (including hash
   // routes like #/join/...), or on any address holding a code or token.
   var AUTH_SEGMENT_RE = /(^|\/)(sso|account|ogid-callback|login|signin|sign-in|join|invite|reset|auth)(\/|$)/i;
+  var ADMIN_SEGMENT_RE = /(^|\/)(admin|oilgate-admin)(\/|$)/i;
   var AUTH_PARAM_RE = /(^|[?&#])(code|state|token|access_token|refresh_token|id_token|provider_token|provider_refresh_token|token_hash|error_description|ogid_[^=&#?]*)=/i;
+
+  function isAdminAddress() {
+    if (ADMIN_SEGMENT_RE.test(location.pathname || '/')) return true;
+    var hashPath = (location.hash || '').replace(/^#/, '').split('?')[0];
+    if (hashPath && ADMIN_SEGMENT_RE.test(hashPath)) return true;
+    return false;
+  }
 
   function isAuthAddress() {
     if (AUTH_SEGMENT_RE.test(location.pathname || '/')) return true;
@@ -132,7 +140,7 @@
     }
   }
 
-  if (window.__OILGATE_TELEMETRY_OFF__ || isSilentOrigin(location) || isAuthAddress()) return;
+  if (window.__OILGATE_TELEMETRY_OFF__ || isSilentOrigin(location) || isAuthAddress() || isAdminAddress()) return;
   window.__OILGATE_TELEMETRY_LOADED__ = true;
 
   var scriptEl = document.currentScript || document.querySelector('script[src*="oilgate-telemetry.js"]');
@@ -172,7 +180,7 @@
   }
 
   function postHub(table, payload) {
-    if (isSilentOrigin(location) || isAuthAddress()) return Promise.resolve();
+    if (isSilentOrigin(location) || isAuthAddress() || isAdminAddress()) return Promise.resolve();
     try {
       return fetch(HUB_URL + '/rest/v1/' + table, {
         method: 'POST',
@@ -191,7 +199,7 @@
   }
 
   function track(eventType, metadata) {
-    if (isSilentOrigin(location) || isAuthAddress()) return Promise.resolve();
+    if (isSilentOrigin(location) || isAuthAddress() || isAdminAddress()) return Promise.resolve();
     var pathStr = getRoutePath();
     var meta = {};
     if (metadata && typeof metadata === 'object') {
@@ -222,7 +230,7 @@
   // So we send config on initial load only (sentOnInit: true) and manual page_view on later route changes.
   function syncGa4Gate(cleanPagePath, cleanPageLoc, pageTitle) {
     if (!VALID_GA4) return { allowed: false, sentOnInit: false };
-    if (isSilentOrigin(location) || isAuthAddress()) {
+    if (isSilentOrigin(location) || isAuthAddress() || isAdminAddress()) {
       window['ga-disable-' + GA4_ID] = true;
       return { allowed: false, sentOnInit: false };
     }
@@ -251,7 +259,7 @@
 
   var lastPath = '';
   function trackPageView() {
-    if (isSilentOrigin(location) || isAuthAddress()) {
+    if (isSilentOrigin(location) || isAuthAddress() || isAdminAddress()) {
       if (VALID_GA4) window['ga-disable-' + GA4_ID] = true;
       return;
     }
